@@ -16,3 +16,8 @@
 
 2. Gamification: User plays the game (as in case 1 or by choice), manages to create score / collects points. Offer minor benefits to the user for this. E.g. small discounts, Magento reward points
 -> Connect this to shopping cart rules ("has played 15 minutes", "has 1000 points")
+
+
+# Pages
+
+[Link Text](https://github.com/n98hackathon/maGAMEto/wiki/Brainstorming-1)
