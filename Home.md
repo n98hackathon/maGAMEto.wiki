@@ -20,4 +20,5 @@
 
 # Pages
 
-[Link Text](https://github.com/n98hackathon/maGAMEto/wiki/Brainstorming-1)
+* [Brainstorming](https://github.com/n98hackathon/maGAMEto/wiki/Brainstorming-1)
+* [Challenges](https://github.com/n98hackathon/maGAMEto/wiki/Challenges)
