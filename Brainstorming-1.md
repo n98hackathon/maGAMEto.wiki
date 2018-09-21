@@ -6,3 +6,6 @@
 * Option to start the game without offline mode (konami code!)
 * Savegames (browser cache / local storage? OR database (but how do you get the score initially?))
 * highscore list?
+* * Show Highscore on Customer detail page?
+* Interface to make the game that will be played configurable
+* Connect Points or Time to the shopping cart rules.
