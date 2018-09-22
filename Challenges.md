@@ -61,6 +61,10 @@ We wanted to test the features with SSL, to be as close to a "real" environment 
 * * Not even with chrome:/flag configuration "#allow-insecure-localhost"
 * Firefox requires manually adding the certificate authority
 
+## Challenge 8:
+
+The major browsers might remove the appcache feature in the future as they want to replace it with service workers. So the challenge is to change the concept of this module.
+
 Steps to solve:
 
 * Have a valid certificate (Create a key, create certificate, sign it yourself etc. , example: https://www.akadia.com/services/ssh_test_certificate.html)
